@@ -1,0 +1,18 @@
+Autora: Maria Eduarda Silveira de Souza
+Ferramenta utilizada: Google Gemini
+Data de uso: 01/12/2026
+
+PARTE 2 
+[Prompt 1 - Simples]
+Explique o que são ponteiros na linguagem C.
+
+[Prompt 2 - Elaborado]
+Atue como um monitor de Algoritmos e Programação. Explique o conceito de ponteiros e alocação de memória na linguagem C para um estudante de primeiro semestre de Ciência da Computação que já entende variáveis básicas e vetores. Estruture a resposta em tópicos curtos, usando uma analogia do cotidiano, um exemplo prático comentado de código em C e listando 2 erros comuns de iniciantes.
+
+PARTE 3 
+[Prompt 3 - Simples]
+Escreva um programa em C que verifique se uma senha é forte.
+
+PARTE 4 - MELHORANDO O PROMPT (VERSÃO REFINADA)
+[Prompt 4 - Elaborado / Refinado]
+Escreva um programa em C (padrão C99) que avalie se uma senha é forte. Requisitos: 1) Não use a biblioteca <ctype.h>, faça as verificações via tabela ASCII; 2) A senha deve ter no mínimo 8 caracteres, uma letra maiúscula, uma minúscula, um número e um caractere especial (!@#$%&*); 3) Trate entradas vazias ou que ultrapassem o limite do buffer de 64 caracteres; 4) Adicione comentários explicando cada bloco; 5) Inclua no final do código um comentário com 3 exemplos de entrada e saída esperada.
